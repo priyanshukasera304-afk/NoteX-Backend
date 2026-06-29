@@ -16,7 +16,7 @@ const app = express();
 
 // 🔥 CORRECTION YAHAN HAI: Purane app.use(cors()) ko hatakar ye dalo
 app.use(cors({
-    origin: 'https://note-x-frontend.vercel.app', // Tumhara live frontend URL
+    origin: ['https://note-x-frontend.vercel.app', 'http://localhost:5173'], // Tumhara live frontend URL
     methods: ['GET', 'POST', 'PUT', 'DELETE'],
     allowedHeaders: ['Content-Type', 'Authorization'],
     credentials: true
