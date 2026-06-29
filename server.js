@@ -15,9 +15,14 @@ connectDB();
 const app = express();
 
 // 🔥 CORRECTION YAHAN HAI: Purane app.use(cors()) ko hatakar ye dalo
+// 🔥 CORRECTION YAHAN HAI: Isme apna asli live frontend URL add kar diya hai
 app.use(cors({
-    origin: ['https://note-x-frontend.vercel.app', 'http://localhost:5173'], // Tumhara live frontend URL
-    methods: ['GET', 'POST', 'PUT', 'DELETE'],
+    origin: [
+        'https://note-x-frontend.vercel.app', 
+        'https://note-x-frontend-priyanshu-projects2.vercel.app', // Tumhara asli live frontend URL
+        'http://localhost:5173' // Local testing ke liye
+    ], 
+    methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization'],
     credentials: true
 }));
