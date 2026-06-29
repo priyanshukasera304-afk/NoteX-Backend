@@ -16,12 +16,12 @@ const app = express();
 
 // 🔥 CORRECTION YAHAN HAI: Purane app.use(cors()) ko hatakar ye dalo
 // 🔥 CORRECTION YAHAN HAI: Isme apna asli live frontend URL add kar diya hai
+// 🔥 CORS ka final aur full-proof solution (Bina kisi extra slash ke)
 app.use(cors({
     origin: [
-        'https://note-x-frontend.vercel.app', 
-        'https://note-x-frontend-priyanshu-projects2.vercel.app', // Tumhara asli live frontend URL
-        'http://localhost:5173' // Local testing ke liye
-    ], 
+        'https://note-x-frontend.vercel.app',
+        'https://note-x-frontend-priyanshu-projects2.vercel.app'
+    ],
     methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization'],
     credentials: true
